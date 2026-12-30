@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: yugen-jarwal
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
